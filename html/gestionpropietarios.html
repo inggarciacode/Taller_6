@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Este es el menu de las mascotas">
+    <meta name="keywords" content="JS, JavaScript, HTML CSS, Mascotas">
+    <meta name="autor" content="Luis Garcia">
+    <script src="../js/propietario.js"></script>
+    <script src="../js/gestionpropietarios.js"></script>
+    <link rel="stylesheet" href="../css/estilos.css">
+    <title>Gestión de Dueños</title>
+</head>
+
+<body>
+
+    <h1>Dueños De Mascota</h1>
+
+    <form>
+        <label for="identificacionPropietario">Identificación</label>
+        <input type="text" id="identificacionPropietario">
+
+        <label for="nombrePropietario">Nombre Completo</label>
+        <input type="text" id="nombrePropietario">
+
+        <label for="correoPropietario">Correo Electrónico</label>
+        <input type="email" id="correoPropietario">
+
+        <label for="telefonoPropietario">Teléfono</label>
+        <input type="text" id="telefonoPropietario">
+
+        <label for="direccionPropietario">Dirección</label>
+        <input type="text" id="direccionPropietario">
+    </form>
+
+    <div style="text-align: center;">
+        <button type="button" onclick="guardarPropietario()">Guardar</button>
+        <button type="button" onclick="actualizarPropietario()">Actualizar</button>
+        <button type="button" onclick="eliminarPropietario()">Eliminar</button>
+        <button type="button" onclick="consultarPropietario()">Consultar</button>
+    </div>
+    
+    <div style="justify-content: center; display: flex;">
+        <button style="background-color: red;" onclick="window.location.href='../index.html'">
+            Regresar
+        </button>
+    </div>
+
+</body>
+
+</html>

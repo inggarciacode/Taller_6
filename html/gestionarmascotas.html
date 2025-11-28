@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Este es el menu de las mascotas">
+    <meta name="keywords" content="JS, JavaScript, HTML CSS, Mascotas">
+    <meta name="autor" content="Luis Garcia">
+    <script src="../js/mascota.js"></script>
+    <script src="../js/gestionarmascotas.js"></script>
+    <link rel="stylesheet" href="../css/estilos.css">
+    <title>Gestión de Mascotas</title>
+</head>
+<body>
+
+    <h1>Gestión de Mascotas</h1>
+
+    <form>
+        <label for="identificacionMascota">Identificación de la Mascota</label>
+        <input type="text" id="identificacionMascota">
+
+        <label for="nombreMascota">Nombre de la Mascota</label>
+        <input type="text" id="nombreMascota">
+
+        <label for="tipoMascota">Tipo de Mascota</label>
+        <select id="tipoMascota">
+            <option value="">Seleccione una Mascota</option>
+            <option value="perro">Perro</option>
+            <option value="gato">Gato</option>
+            <option value="ave">Ave</option>
+            <option value="reptil">Reptil</option>
+            <option value="otro">Otro</option>
+        </select>
+
+        <label for="fechaNacimientoMascota">Fecha de Nacimiento</label>
+        <input type="date" id="fechaNacimientoMascota">
+
+        <label for="propietarioMascota">Dueño Asignado</label>
+        <select id="propietarioMascota"></select>
+    </form>
+
+    <div style="text-align:center;">
+        <button type="button" onclick="guardarMascota()">Guardar</button>
+        <button type="button" onclick="actualizarMascota()">Actualizar</button>
+        <button type="button" onclick="eliminarMascota()">Eliminar</button>
+        <button type="button" onclick="consultarMascota()">Consultar</button>
+    </div>
+
+        <div style="justify-content: center; display: flex;">
+        <button style="background-color: red;" onclick="window.location.href='../index.html'">
+            Regresar
+        </button>
+    </div>
+
+
+</body>
+</html>
